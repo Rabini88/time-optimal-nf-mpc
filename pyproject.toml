@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "time-optimal-navigation"
+version = "0.1.0"
+description = "Time-optimal navigation with Navigation Functions — MPC for omnidirectional robots"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "casadi",
+    "mujoco",
+]
+
+[project.optional-dependencies]
+sitl = ["gym-pybullet-drones"]
+crazyflow = ["crazyflow"]
+acados = ["acados-template"]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+include = ["src*"]

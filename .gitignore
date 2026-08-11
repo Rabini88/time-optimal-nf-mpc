@@ -1,0 +1,49 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# ===== Virtual environments =====
+.venv/
+venv/
+env/
+
+# ===== CasADi JIT / Acados generated code =====
+jit_tmp*.c
+tmp_casadi_compiler_shell*
+c_generated_code/
+
+# ===== Compiled shared libraries =====
+*.so
+*.dylib
+*.dll
+*.o
+*.obj
+
+# ===== Generated data / results (regenerate by running the code) =====
+*.mat
+*.npy
+*.npz
+*.pkl
+*.h5
+results/
+outputs/
+experiments/**/section5_out/
+experiments/**/exE_prototype/
+experiments/**/exD_evolve*/
+experiments/**/exD_exploration/
+
+# ===== External SITL dependencies (installed via setup_linux_env.sh) =====
+third_party/
+
+# ===== OS / IDE =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
